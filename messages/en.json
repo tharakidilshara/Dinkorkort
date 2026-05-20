@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "title": "Dinkörkort — B & Taxi Licence Practice",
+    "description": "Practice theory for category B and taxi driver licence with Dinkörkort. Study path, mock tests and timed paper exams with explanations."
+  },
+  "common": {
+    "appName": "Dinkörkort",
+    "appNameShort": "Dinkörkort",
+    "freeBadge": "Free to practice · v1",
+    "back": "Back",
+    "startPracticing": "Start practicing"
+  },
+  "language": {
+    "label": "Language",
+    "sv": "Svenska",
+    "en": "English"
+  },
+  "home": {
+    "eyebrow": "Theory tests in Sweden",
+    "title": "Choose your licence and start practicing",
+    "subtitle": "Practice questions with a study path, mock tests and timed paper exams. Choose category B or taxi driver licence.",
+    "chooseLicence": "Pick your path",
+    "chooseLicenceHint": "Each licence has its own layout, questions and exam format — choose what fits you.",
+    "stats": {
+      "free": "100% free",
+      "modes": "4 practice modes",
+      "licences": "Category B & Taxi"
+    },
+    "howItWorks": "How it works",
+    "highlights": {
+      "studyPath": {
+        "title": "Study path",
+        "text": "Step by step through every topic with explanations."
+      },
+      "timedTests": {
+        "title": "Timed exams",
+        "text": "Mock and paper tests that feel like the real knowledge exam."
+      },
+      "explanations": {
+        "title": "Explanations",
+        "text": "Learn from every answer — right away or after the test."
+      }
+    },
+    "footer": "for educational purposes"
+  },
+  "licences": {
+    "b": {
+      "title": "Category B licence",
+      "tagline": "Passenger car",
+      "description": "Practice car theory — road signs, traffic rules, environment and the knowledge test.",
+      "featureStudyPath": "Study path",
+      "featurePractice": "Practice by topic",
+      "featureExams": "Mock & paper test"
+    },
+    "taxi": {
+      "title": "Taxi driver licence",
+      "tagline": "Professional taxi",
+      "description": "Practice taxi theory — traffic, customer service, safety and taxi regulations.",
+      "featureStudyPath": "Study path",
+      "featurePractice": "Practice by topic",
+      "featureExams": "Mock & paper test"
+    }
+  },
+  "hub": {
+    "comingSoon": "Menu for study path, practice and exams will be added in the next step."
+  }
+}

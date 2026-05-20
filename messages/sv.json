@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "title": "Dinkörkort — B-körkort & Taxi",
+    "description": "Öva teori för B-körkort och taxiförarlegitimation med Dinkörkort. Studieväg, provtest och papperstest med förklaringar."
+  },
+  "common": {
+    "appName": "Dinkörkort",
+    "appNameShort": "Dinkörkort",
+    "freeBadge": "Gratis att öva · v1",
+    "back": "Tillbaka",
+    "startPracticing": "Börja öva"
+  },
+  "language": {
+    "label": "Språk",
+    "sv": "Svenska",
+    "en": "English"
+  },
+  "home": {
+    "eyebrow": "Teoriprov i Sverige",
+    "title": "Välj körkort och börja öva",
+    "subtitle": "Övningsfrågor med studieväg, provtest och papperstest med timer. Välj B-körkort eller taxiförarlegitimation.",
+    "chooseLicence": "Välj din väg",
+    "chooseLicenceHint": "Varje körkort har eget upplägg, frågor och provformat — välj det som passar dig.",
+    "stats": {
+      "free": "100 % gratis",
+      "modes": "4 övningslägen",
+      "licences": "B-körkort & Taxi"
+    },
+    "howItWorks": "Så fungerar det",
+    "highlights": {
+      "studyPath": {
+        "title": "Studieväg",
+        "text": "Steg-för-steg genom alla ämnen med förklaringar."
+      },
+      "timedTests": {
+        "title": "Tidsatta prov",
+        "text": "Provtest och papperstest som riktiga kunskapsprovet."
+      },
+      "explanations": {
+        "title": "Förklaringar",
+        "text": "Lär dig av varje svar — direkt eller efter provet."
+      }
+    },
+    "footer": "för utbildningssyfte"
+  },
+  "licences": {
+    "b": {
+      "title": "B-körkort",
+      "tagline": "Personbil",
+      "description": "Öva teori för personbil — vägmärken, trafikregler, miljö och kunskapsprov.",
+      "featureStudyPath": "Studieväg",
+      "featurePractice": "Övning per ämne",
+      "featureExams": "Provtest & papperstest"
+    },
+    "taxi": {
+      "title": "Taxiförarlegitimation",
+      "tagline": "Yrkestrafik",
+      "description": "Öva teori för taxi — trafik, kundservice, säkerhet och taxitrafik.",
+      "featureStudyPath": "Studieväg",
+      "featurePractice": "Övning per ämne",
+      "featureExams": "Provtest & papperstest"
+    }
+  },
+  "hub": {
+    "comingSoon": "Meny för studieväg, övning och prov kommer här nästa steg."
+  }
+}

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Körkort Practice App — Visual Flow Diagrams</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --border: #2d3a4f;
+      --text: #e7ecf3;
+      --muted: #8b9cb3;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.15);
+      --b-licence: #22c55e;
+      --taxi: #f59e0b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 20, 25, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      min-height: calc(100vh - 80px);
+    }
+
+    nav {
+      position: sticky;
+      top: 80px;
+      align-self: start;
+      max-height: calc(100vh - 80px);
+      overflow-y: auto;
+      padding: 1rem;
+      border-right: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    nav h2 {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 0.75rem;
+    }
+
+    nav a {
+      display: block;
+      padding: 0.45rem 0.6rem;
+      margin-bottom: 0.2rem;
+      border-radius: 6px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    main {
+      padding: 1.5rem 2rem 3rem;
+      max-width: 1200px;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .card.b { border-left: 4px solid var(--b-licence); }
+    .card.taxi { border-left: 4px solid var(--taxi); }
+
+    .card h3 { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    .card ul { margin: 0; padding-left: 1.1rem; font-size: 0.85rem; color: var(--muted); }
+
+    section {
+      margin-bottom: 3rem;
+      scroll-margin-top: 100px;
+    }
+
+    section h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.35rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section .desc {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0.5rem 0 1rem;
+    }
+
+    .diagram-wrap {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      overflow-x: auto;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .diagram-wrap .mermaid {
+      display: flex;
+      justify-content: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.75rem;
+      text-align: left;
+    }
+
+    th { background: var(--surface); color: var(--muted); font-weight: 500; }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+      .layout { grid-template-columns: 1fr; }
+      nav {
+        position: relative;
+        top: 0;
+        max-height: none;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      main { padding: 1rem; }
+    }
+
+    @media print {
+      body { background: #fff; color: #000; }
+      header, nav { display: none; }
+      .diagram-wrap { box-shadow: none; page-break-inside: avoid; }
+      section { page-break-after: always; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Körkort Practice Web App</h1>
+    <p>Visual flow diagrams — B licence &amp; Taxi · Study path · Mock &amp; Paper tests</p>
+  </header>
+
+  <div class="layout">
+    <nav>
+      <h2>Diagrams</h2>
+      <a href="#overview">Overview</a>
+      <a href="#flow-1">1. Entry &amp; licence</a>
+      <a href="#flow-2">2. Main menu</a>
+      <a href="#flow-3">3. Study path</a>
+      <a href="#flow-4">4. Practice by topic</a>
+      <a href="#flow-5">5. Mock test</a>
+      <a href="#flow-6">6. Paper test</a>
+      <a href="#flow-7">7. Explanations</a>
+      <a href="#flow-8">8. Progress</a>
+      <a href="#flow-9">9. User journey</a>
+      <a href="#flow-10">10. Paid (future)</a>
+      <a href="#routes">Routes table</a>
+    </nav>
+
+    <main>
+      <div id="overview" class="overview">
+        <div class="card b">
+          <h3>B-körkort</h3>
+          <ul>
+            <li>Study modules</li>
+            <li>Practice &amp; mock</li>
+            <li>Timed paper exam</li>
+          </ul>
+        </div>
+        <div class="card taxi">
+          <h3>Taxi licence</h3>
+          <ul>
+            <li>Same flow structure</li>
+            <li>Separate question bank</li>
+            <li>Taxi exam rules</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Exam modes</h3>
+          <ul>
+            <li>Learn — explanations live</li>
+            <li>Mock — review after</li>
+            <li>Paper — strict timer</li>
+          </ul>
+        </div>
+      </div>
+
+      <section id="flow-1">
+        <h2>1. App entry and licence selection</h2>
+        <p class="desc">User lands on home and chooses B-körkort or Taxi track.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    Start([User opens site]) --> Home[Home page]
+    Home --> Choose{Licence type?}
+    Choose -->|B-körkort| BHub[B licence hub]
+    Choose -->|Taxi| TaxiHub[Taxi licence hub]
+    BHub --> BMenu[B menu]
+    TaxiHub --> TaxiMenu[Taxi menu]
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-2">
+        <h2>2. Main menu (per licence)</h2>
+        <p class="desc">Hub navigation: study path, practice, mock, paper test, progress.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    Hub[Licence hub] --> Menu{What to do?}
+    Menu -->|Follow curriculum| Path[Study path / modules]
+    Menu -->|Train one topic| Topic[Practice by topic]
+    Menu -->|Mixed training| Mock[Mock test]
+    Menu -->|Exam simulation| Paper[Paper test - timed]
+    Menu -->|See progress| Progress[Progress & weak areas]
+    Path --> Hub
+    Topic --> Hub
+    Mock --> Hub
+    Paper --> Hub
+    Progress --> Hub
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-3">
+        <h2>3. Study path (guided learning)</h2>
+        <p class="desc">Modules with theory, practice, mini-quiz, and explanations.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    Path[Study path overview] --> ModList[Module list with status]
+    ModList --> PickMod{Select module}
+    PickMod --> Intro[Module intro / theory]
+    Intro --> ModPractice[Module practice questions]
+    ModPractice --> Ans{Answer}
+    Ans --> ShowExp[Show correct + explanation]
+    ShowExp --> MoreQ{More in module?}
+    MoreQ -->|Yes| ModPractice
+    MoreQ -->|No| MiniCheck[Module mini-quiz]
+    MiniCheck --> MiniResult[Mini-quiz result]
+    MiniResult --> ReviewMini{Review mistakes?}
+    ReviewMini -->|Yes| ExpList[Explanations per wrong answer]
+    ReviewMini -->|No| UpdateProg[Mark module progress]
+    ExpList --> UpdateProg
+    UpdateProg --> ModList
+    ModList --> AllDone{All modules done?}
+    AllDone -->|Suggest| SuggestMock[Suggest mock / paper test]
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-4">
+        <h2>4. Practice by topic</h2>
+        <p class="desc">Learn mode (no timer) or practice mode with immediate feedback.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    Topic[Practice by topic] --> CatList[Choose category / subtopic]
+    CatList --> ModePick{Mode?}
+    ModePick -->|Learn| Learn[Timer off - explanation after each]
+    ModePick -->|Practice| Pract[Optional timer - explanation after each]
+    Learn --> QLoop[Show question]
+    Pract --> QLoop
+    QLoop --> Answer[User selects answer]
+    Answer --> Feedback[Correct / wrong + explanation]
+    Feedback --> NextQ{Continue?}
+    NextQ -->|Next question| QLoop
+    NextQ -->|Stop| Summary[Session summary]
+    Summary --> CatList
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-5">
+        <h2>5. Mock test</h2>
+        <p class="desc">Timed mixed test; explanations only after submit.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    MockStart[Mock test setup] --> Rules[Show rules: time, questions, pass criteria]
+    Rules --> Confirm{Start?}
+    Confirm -->|No| BackHub[Back to hub]
+    Confirm -->|Yes| Run[Run mock test]
+    Run --> Q[Question N - timer running]
+    Q --> Select[User selects answer - no explanation yet]
+    Select --> Save[Save answer]
+    Save --> LastQ{Last question?}
+    LastQ -->|No| Q
+    LastQ -->|Yes| Submit{Submit or time up?}
+    Submit --> Score[Calculate score - pass / fail]
+    Score --> Result[Results screen]
+    Result --> Choice{Next step?}
+    Choice -->|Review all| Review[Question list + explanations]
+    Choice -->|Review mistakes only| Wrong[Wrong answers + explanations]
+    Choice -->|Retry| MockStart
+    Choice -->|Home| BackHub
+    Review --> BackHub
+    Wrong --> BackHub
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-6">
+        <h2>6. Paper test (full exam)</h2>
+        <p class="desc">Strict countdown, paper-style UI, auto-submit when time ends.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    PaperStart[Paper test setup] --> ExamRules[Full exam rules - B or Taxi config]
+    ExamRules --> Ready{Ready to start?}
+    Ready -->|No| Hub[Back to hub]
+    Ready -->|Yes| Strict[Strict countdown starts]
+    Strict --> Page[One question per screen - paper style]
+    Page --> Nav{User action}
+    Nav -->|Answer & next| Page
+    Nav -->|Flag for review| Flag[Mark question]
+    Flag --> Page
+    Nav -->|Jump to question| Page
+    Strict --> TimeCheck{Time remaining?}
+    TimeCheck -->|0| AutoSubmit[Auto-submit]
+    TimeCheck -->|Yes| Nav
+    Nav -->|Submit exam| ManualSubmit[Manual submit]
+    AutoSubmit --> Final[Final scoring]
+    ManualSubmit --> Final
+    Final --> PassFail[Pass / fail vs licence rules]
+    PassFail --> ExamResult[Exam result screen]
+    ExamResult --> Post{After exam}
+    Post -->|Review mistakes| Mistakes[Mistakes + explanations only]
+    Post -->|Full review| FullRev[All questions + explanations]
+    Post -->|New paper test| PaperStart
+    Post -->|Study weak topics| Weak[Practice weak categories]
+    Mistakes --> Hub
+    FullRev --> Hub
+    Weak --> Hub
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-7">
+        <h2>7. When explanations appear</h2>
+        <p class="desc">Learn/practice = immediate; mock/paper = after test ends.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart LR
+    subgraph Learn_Practice
+        A1[Answer] --> A2[Immediate explanation]
+    end
+    subgraph Mock_Paper
+        B1[Answer during test] --> B2[No explanation]
+        B2 --> B3[Test ends]
+        B3 --> B4[Explanation on review screen]
+    end
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-8">
+        <h2>8. Progress (v1, localStorage)</h2>
+        <p class="desc">Modules completed, scores, weak topics — no login required.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    Progress[Progress page] --> Local[Read localStorage]
+    Local --> Show[Show: modules done, last scores, weak tags]
+    Show --> Action{User action}
+    Action -->|Practice weak topic| Topic[Practice by topic - filtered]
+    Action -->|Continue path| Path[Study path]
+    Action -->|Take mock| Mock[Mock test]
+    Topic --> Hub[Back to hub]
+    Path --> Hub
+    Mock --> Hub
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-9">
+        <h2>9. End-to-end user journey</h2>
+        <p class="desc">Recommended path from first visit to exam-ready.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    A([Visit site]) --> B[Choose B or Taxi]
+    B --> C[Study path - modules + explanations]
+    C --> D[Practice by topic]
+    D --> E[Mock test - timed]
+    E --> F{Pass mock consistently?}
+    F -->|Not yet| C
+    F -->|Yes| G[Paper test - full timed exam]
+    G --> H{Pass paper?}
+    H -->|No| I[Review mistakes + weak topics]
+    I --> C
+    H -->|Yes| J([Ready for real prov])
+          </pre>
+        </div>
+      </section>
+
+      <section id="flow-10">
+        <h2>10. Future paid content</h2>
+        <p class="desc">Not in v1 — accounts and premium packs later.</p>
+        <div class="diagram-wrap">
+          <pre class="mermaid">
+flowchart TD
+    v1[v1 - free] --> Account[Optional: create account]
+    Account --> Paid{Subscribe?}
+    Paid -->|Yes| Premium[Premium question packs / analytics]
+    Paid -->|No| v1
+          </pre>
+        </div>
+      </section>
+
+      <section id="routes">
+        <h2>Suggested routes</h2>
+        <table>
+          <thead>
+            <tr><th>Route</th><th>Flow</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>/</code></td><td>1 — Home, licence choice</td></tr>
+            <tr><td><code>/b</code>, <code>/taxi</code></td><td>2 — Licence hub</td></tr>
+            <tr><td><code>/b/study</code>, <code>/taxi/study</code></td><td>3 — Study path</td></tr>
+            <tr><td><code>/b/practice</code>, <code>/taxi/practice</code></td><td>4 — Practice by topic</td></tr>
+            <tr><td><code>/b/mock</code>, <code>/taxi/mock</code></td><td>5 — Mock test</td></tr>
+            <tr><td><code>/b/exam</code>, <code>/taxi/exam</code></td><td>6 — Paper test</td></tr>
+            <tr><td><code>/b/progress</code>, <code>/taxi/progress</code></td><td>8 — Progress</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <footer>
+        Companion file: <strong>FLOW.md</strong> (same diagrams in Markdown).<br />
+        Open this HTML file in any browser to view interactive diagrams. Use Print (Ctrl+P) to save as PDF.
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: "neutral",
+      flowchart: { curve: "basis", padding: 16 },
+      securityLevel: "loose",
+    });
+
+    const sections = document.querySelectorAll("section[id^='flow-'], #overview, #routes");
+    const navLinks = document.querySelectorAll("nav a");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((a) => {
+              a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id);
+            });
+          }
+        });
+      },
+      { rootMargin: "-30% 0px -60% 0px" }
+    );
+
+    sections.forEach((s) => observer.observe(s));
+  </script>
+</body>
+</html>
