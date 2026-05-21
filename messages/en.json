@@ -327,6 +327,58 @@
       }
     }
   },
+  "taxiTheory": {
+    "pageTitle": "Taxi theory",
+    "pageDescription": "Two parts matching the Trafikverket knowledge test — choose an area to study.",
+    "intro": "The taxi driver knowledge test has two parts. You may take them in any order, but both must be passed within 6 months.",
+    "sectionsTitle": "Theory sections",
+    "sectionsHint": "Each section matches one part of the test at Trafikverket.",
+    "backToTheory": "Back to taxi theory",
+    "partLabel": "Part {part}",
+    "examInfoTitle": "About the test",
+    "topicsTitle": "Topics in this section",
+    "topicsHint": "What you need to know for this test part.",
+    "lessonsTitle": "Topics in this lesson",
+    "lessonsHint": "All theory is shown below — scroll or jump to a topic. Matches knowledge test part 2.",
+    "contentComingSoon": "Questions and lessons for this area are coming soon to Dinkörkort.",
+    "contentSwedishOnly": "Theory material is in Swedish (same language as the test at Trafikverket).",
+    "sections": {
+      "safetyBehavior": {
+        "title": "Safety and behavior",
+        "description": "Part 1 — planning, safety, customer care, vehicle knowledge and more.",
+        "summary": "Focus on safe driving, passengers, workplace conditions and how you act in traffic as a taxi driver.",
+        "examQuestions": "About 70 questions (65 scored) — 50 minutes",
+        "examPass": "At least 48 correct answers to pass",
+        "examTime": "Taken on computer at Trafikverket",
+        "topics": [
+          "Trip planning and navigation",
+          "Eco driving and environment",
+          "Traffic safety",
+          "Customer care and service",
+          "Illness, fatigue and impairment",
+          "Working environment",
+          "Judgment and responsibility",
+          "Vehicle knowledge"
+        ]
+      },
+      "taxiLicense": {
+        "title": "Taxi driver's licence",
+        "description": "Part 2 — taxi traffic, road rules and road signs.",
+        "summary": "Rules and laws for taxi traffic and road traffic — what you need for your taxi driver qualification.",
+        "examQuestions": "About 50 questions (46 scored) — 50 minutes",
+        "examPass": "At least 34 correct answers to pass",
+        "examTime": "Taken on computer at Trafikverket",
+        "topics": [
+          "Taxi driver licence and application",
+          "Vehicles, police checks and taximeter",
+          "Vehicle knowledge and tyres",
+          "Environment and eco driving",
+          "Give-way rules",
+          "School transport and rest periods"
+        ]
+      }
+    }
+  },
   "taxiHub": {
     "title": "Taxi driver licence",
     "description": "Everything you need to pass taxi theory — follow the steps, practice and take exams.",
@@ -341,7 +393,7 @@
       },
       "theory": {
         "title": "Theory",
-        "description": "Read and learn taxi theory with explanations for every topic."
+        "description": "Two parts: safety & behavior and taxi driver's licence — like the knowledge test."
       },
       "practice": {
         "title": "Practice by topic",

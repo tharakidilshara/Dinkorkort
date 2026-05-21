@@ -329,6 +329,58 @@
       }
     }
   },
+  "taxiTheory": {
+    "pageTitle": "Taxi-teori",
+    "pageDescription": "Två delar som motsvarar kunskapsprovet hos Trafikverket — välj ett område att studera.",
+    "intro": "Kunskapsprovet för taxiförarlegitimation består av två delprov. Du kan göra dem i valfri ordning, men båda måste vara godkända inom 6 månader.",
+    "sectionsTitle": "Teoridelar",
+    "sectionsHint": "Varje del motsvarar ett delprov på Trafikverket.",
+    "backToTheory": "Tillbaka till taxi-teori",
+    "partLabel": "Del {part}",
+    "examInfoTitle": "Om provet",
+    "topicsTitle": "Ämnen i denna del",
+    "topicsHint": "Det du behöver kunna för delprovet.",
+    "lessonsTitle": "Ämnen i lektionen",
+    "lessonsHint": "All teori visas nedan — scrolla eller hoppa till ett ämne. Motsvarar kunskapsprov del 2.",
+    "contentComingSoon": "Frågor och lektioner för detta område kommer snart i Dinkörkort.",
+    "contentSwedishOnly": "Teorimaterialet är på svenska (samma som provet hos Trafikverket).",
+    "sections": {
+      "safetyBehavior": {
+        "title": "Säkerhet och beteende",
+        "description": "Delprov 1 — planering, säkerhet, bemötande, fordonskännedom med mera.",
+        "summary": "Fokus på säker körning, passagerare, arbetsmiljö och hur du hanterar dig i trafiken som taxiförare.",
+        "examQuestions": "Ca 70 frågor (65 poängsätts) — 50 minuter",
+        "examPass": "Minst 48 rätt svar för godkänt",
+        "examTime": "Görs på dator hos Trafikverket",
+        "topics": [
+          "Planering av körning och navigering",
+          "Körekonomi och miljö",
+          "Trafiksäkerhet",
+          "Bemötande och service",
+          "Sjukdomar, trötthet och påverkan",
+          "Arbetsmiljö",
+          "Omdöme och ansvar",
+          "Fordonskännedom"
+        ]
+      },
+      "taxiLicense": {
+        "title": "Taxiförarlegitimation",
+        "description": "Delprov 2 — taxitrafik, trafikregler och vägmärken.",
+        "summary": "Regler och lagar som gäller taxitrafik och vägtrafik — det som krävs för din taxiförarlegitimation.",
+        "examQuestions": "Ca 50 frågor (46 poängsätts) — 50 minuter",
+        "examPass": "Minst 34 rätt svar för godkänt",
+        "examTime": "Görs på dator hos Trafikverket",
+        "topics": [
+          "Taxiförarlegitimation och ansökan",
+          "Fordon, poliskontroll och taxameter",
+          "Fordonskännedom och däck",
+          "Miljö och miljökörning",
+          "Väjningsregler",
+          "Skolskjuts och vilotider"
+        ]
+      }
+    }
+  },
   "taxiHub": {
     "title": "Taxiförarlegitimation",
     "description": "Allt du behöver för att klara taxi-teorin — följ stegen, öva och gör prov.",
@@ -343,7 +395,7 @@
       },
       "theory": {
         "title": "Teori",
-        "description": "Läs och lär dig taxi-teori med förklaringar per ämne."
+        "description": "Två delar: säkerhet & beteende samt taxiförarlegitimation — som kunskapsprovet."
       },
       "practice": {
         "title": "Övning per ämne",

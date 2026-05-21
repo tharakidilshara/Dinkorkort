@@ -12,6 +12,8 @@ type HubSubpageShellProps = {
   licence: LicenceId;
   title: string;
   description: string;
+  backHref?: string;
+  backLabel?: string;
   children?: React.ReactNode;
 };
 
@@ -19,6 +21,8 @@ export async function HubSubpageShell({
   licence,
   title,
   description,
+  backHref,
+  backLabel,
   children,
 }: HubSubpageShellProps) {
   const tHub = await getTranslations(`${licence}Hub`);
@@ -33,10 +37,10 @@ export async function HubSubpageShell({
           variant="ghost"
           size="sm"
           className={cn("mb-6 -ml-2", theme.backButton)}
-          render={<Link href={`/${licence}`} />}
+          render={<Link href={backHref ?? `/${licence}`} />}
         >
           <ArrowLeft data-icon="inline-start" />
-          {tHub("backToHub")}
+          {backLabel ?? tHub("backToHub")}
         </Button>
         {children ?? (
           <p

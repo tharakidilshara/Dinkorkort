@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" role="img">
+  <rect x="5" y="15" width="90" height="70" rx="8" fill="#1e293b"/>
+  <text x="50" y="55" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="12" font-weight="bold">LEDIG</text>
+  <rect x="105" y="15" width="90" height="70" rx="8" fill="#1e293b"/>
+  <text x="150" y="55" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="11" font-weight="bold">UPPTAGEN</text>
+  <rect x="205" y="15" width="90" height="70" rx="8" fill="#1e293b"/>
+  <text x="250" y="55" text-anchor="middle" fill="#f87171" font-family="monospace" font-size="11" font-weight="bold">STOPPAD</text>
+</svg>
