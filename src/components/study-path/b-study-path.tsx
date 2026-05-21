@@ -1,13 +1,12 @@
 import { getTranslations } from "next-intl/server";
 import { AnimatedStudyPath } from "@/components/study-path/animated-study-path";
-import type { PathStepContent } from "@/components/study-path/path-step-types";
-import {
-  bLicensePathSteps,
-  bPathVideos,
-  type BPathInAppLink,
-} from "@/data/b-license-path";
+import type {
+  PathStepContent,
+  StudyPathInAppLink,
+} from "@/components/study-path/path-step-types";
+import { bLicensePathSteps, bPathVideos } from "@/data/b-license-path";
 
-const inAppHrefs: Record<BPathInAppLink, string> = {
+const inAppHrefs: Record<StudyPathInAppLink, string> = {
   theory: "/b/theory",
   practice: "/b/practice",
   mock: "/b/mock",
@@ -54,6 +53,7 @@ export async function BStudyPath() {
 
   return (
     <AnimatedStudyPath
+      variant="b"
       steps={steps}
       overviewStepIds={overviewStepIds}
       labels={{

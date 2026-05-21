@@ -210,6 +210,123 @@
       }
     }
   },
+  "taxiStudyPath": {
+    "pageTitle": "Path to taxi driver licence",
+    "pageDescription": "Step by step from a category B licence to taxi driver qualification — per Transportstyrelsen and Trafikverket.",
+    "overviewLabel": "Overview — 8 steps",
+    "overview": "You must already hold a category B licence. Then: new photo (SEK 120), two theory parts, driving test, medical certificate and application. Step 3 you can prepare with Dinkörkort.",
+    "costLabel": "Cost",
+    "costNote": "Listed test fees are weekday before 6 p.m. — not driving school or preparation.",
+    "inAppLabel": "Practice in Dinkörkort",
+    "inAppLinks": {
+      "theory": "Theory",
+      "practice": "Practice by topic",
+      "mock": "Mock test",
+      "exam": "Paper test"
+    },
+    "videosTitle": "Recommended videos",
+    "videosHint": "",
+    "footerNote": "Listed fees and rules may have changed. Always verify current information with Transportstyrelsen and Trafikverket.",
+    "steps": {
+      "prerequisites": {
+        "shortTitle": "Requirements",
+        "title": "Step 1 — Basic requirements",
+        "summary": "Valid category B licence for at least two years, suitability requirements and medical basics per Transportstyrelsen.",
+        "cost": "—",
+        "linkLabel": "Transport Agency — taxi driver licence",
+        "details": [
+          "You must be at least 21 (check current rules with Transportstyrelsen).",
+          "Category B licence (or equivalent) for at least two years without revocation in the last two years.",
+          "You must be assessed as suitable regarding professional competence and compliance when applying."
+        ]
+      },
+      "photo": {
+        "shortTitle": "Photo",
+        "title": "Step 2 — Photo and signature at Trafikverket",
+        "summary": "Before your first taxi test you must be photographed and provide a signature at a Trafikverket test centre.",
+        "cost": "SEK 120",
+        "linkLabel": "Trafikverket — fees",
+        "details": [
+          "Applies from 29 September 2024 for new taxi tests.",
+          "Book an appointment or visit a test centre per Trafikverket instructions.",
+          "The photo is used for your taxi driver licence card."
+        ]
+      },
+      "theoryPractice": {
+        "shortTitle": "Prepare theory",
+        "title": "Step 3 — Prepare for the knowledge test",
+        "summary": "Practise taxi theory in Dinkörkort — traffic, taxi rules, safety, customer care and legislation.",
+        "cost": "Free in Dinkörkort",
+        "linkLabel": "",
+        "details": [
+          "The knowledge test has two parts — you choose the order.",
+          "Part 1: safety and behaviour (about 70 questions, 50 minutes).",
+          "Part 2: legislation (about 50 questions, 50 minutes).",
+          "Both parts must be passed within 6 months of passing the first part."
+        ]
+      },
+      "knowledgePart1": {
+        "shortTitle": "Theory part 1",
+        "title": "Step 4 — Knowledge test part 1 (safety & behaviour)",
+        "summary": "Planning, eco driving, environment, safety, customer care, vehicle knowledge and more. At least 48 correct out of 65 scored.",
+        "cost": "SEK 420",
+        "linkLabel": "Book test at Trafikverket",
+        "details": [
+          "50 minutes on computer at Trafikverket.",
+          "Passed theory parts must not be older than 3 years when you apply for the licence.",
+          "Practise with mock and paper tests in Dinkörkort before test day."
+        ]
+      },
+      "knowledgePart2": {
+        "shortTitle": "Theory part 2",
+        "title": "Step 5 — Knowledge test part 2 (legislation)",
+        "summary": "Taxi traffic, road rules and signs. At least 34 correct out of 46 scored.",
+        "cost": "SEK 420",
+        "linkLabel": "Book test at Trafikverket",
+        "details": [
+          "50 minutes — can be taken before or after part 1.",
+          "Both parts within 6 months of passing the first part.",
+          "Evening/weekend: higher fee per Trafikverket price list."
+        ]
+      },
+      "drivingTest": {
+        "shortTitle": "Driving test",
+        "title": "Step 6 — Taxi driving test",
+        "summary": "At least 35 minutes. Vehicle check, passenger safety, town and country driving, routes to given destinations.",
+        "cost": "SEK 1,000",
+        "linkLabel": "Book driving test at Trafikverket",
+        "details": [
+          "Valid category B licence and approved ID required.",
+          "Using Trafikverket's car: about SEK 800 (weekday) per price list.",
+          "Evening/weekend: about SEK 1,400. Passed driving test max 1 year old when applying."
+        ]
+      },
+      "medical": {
+        "shortTitle": "Medical cert.",
+        "title": "Step 7 — Medical certificate",
+        "summary": "Health examination by a doctor — certificate must be current when you apply for the licence.",
+        "cost": "Varies",
+        "linkLabel": "Transport Agency — requirements",
+        "details": [
+          "Certificate is normally issued within two months before application.",
+          "Bring valid ID to the doctor.",
+          "Check exact requirements on Transportstyrelsen's website."
+        ]
+      },
+      "application": {
+        "shortTitle": "Application",
+        "title": "Step 8 — Apply for taxi driver licence",
+        "summary": "When theory parts, driving test and medical certificate are complete, apply at Transportstyrelsen with e-ID.",
+        "cost": "Per Transport Agency",
+        "linkLabel": "Apply at Transportstyrelsen",
+        "details": [
+          "Apply via e-service when all tests and certificates are approved.",
+          "Transportstyrelsen assesses suitability and processes your case.",
+          "The licence is valid for five years (renewal per current rules)."
+        ]
+      }
+    }
+  },
   "taxiHub": {
     "title": "Taxi driver licence",
     "description": "Everything you need to pass taxi theory — follow the steps, practice and take exams.",

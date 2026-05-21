@@ -1,7 +1,7 @@
-import type { BPathInAppLink, BPathStepId } from "@/data/b-license-path";
+export type StudyPathInAppLink = "theory" | "practice" | "mock" | "exam";
 
 export type PathStepContent = {
-  id: BPathStepId;
+  id: string;
   number: number;
   title: string;
   summary: string;
@@ -9,7 +9,7 @@ export type PathStepContent = {
   details: string[];
   linkLabel?: string;
   externalUrl?: string;
-  inAppLinks?: { key: BPathInAppLink; label: string; href: string }[];
+  inAppLinks?: { key: StudyPathInAppLink; label: string; href: string }[];
 };
 
 export type StudyPathLabels = {

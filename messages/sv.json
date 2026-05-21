@@ -210,6 +210,125 @@
       }
     }
   },
+  "taxiStudyPath": {
+    "pageTitle": "Vägen till taxiförarlegitimation",
+    "pageDescription": "Steg-för-steg från B-körkort till taxiförarlegitimation — enligt Transportstyrelsen och Trafikverket.",
+    "overviewLabel": "Översikt — 8 steg",
+    "overview": "Du måste redan ha B-körkort. Därefter: nytt foto (120 kr), två teoridelar, körprov, läkarintyg och ansökan. Steg 3 kan du förbereda med Dinkörkort.",
+    "costLabel": "Kostnad",
+    "costNote": "Angivna provavgifter är vardag före kl. 18 — inte trafikskola eller förberedelse.",
+    "inAppLabel": "Öva i Dinkörkort",
+    "inAppLinks": {
+      "theory": "Teori",
+      "practice": "Övning per ämne",
+      "mock": "Provtest",
+      "exam": "Papperstest"
+    },
+    "videosTitle": "Rekommenderade videor",
+    "videosHint": "",
+    "footerNote": "Angivna kostnader och regler kan ha ändrats. Kontrollera alltid aktuella uppgifter hos Transportstyrelsen och Trafikverket.",
+    "steps": {
+      "prerequisites": {
+        "shortTitle": "Krav",
+        "title": "Steg 1 — Grundkrav",
+        "summary": "Giltigt B-körkort i minst två år, lämplighetskrav och medicinska grundkrav enligt Transportstyrelsen.",
+        "cost": "—",
+        "linkLabel": "Transportstyrelsen — taxiförarlegitimation",
+        "details": [
+          "Du ska ha fyllt 21 år (kontrollera aktuella regler hos Transportstyrelsen).",
+          "B-körkort (eller motsvarande) i minst två år utan återkallelse de senaste två åren.",
+          "Du ska bedömas lämplig avseende yrkeskompetens och laglydnad vid ansökan."
+        ]
+      },
+      "photo": {
+        "shortTitle": "Nytt foto",
+        "title": "Steg 2 — Nytt foto och signatur (obligatoriskt)",
+        "summary": "Du måste ta ett nytt foto för taxiförarlegitimation — B-körkortsfotot räcker inte. Gör det hos Trafikverket innan ditt första taxi-prov. Avgift 120 kr.",
+        "cost": "120 kr",
+        "linkLabel": "Trafikverket — priser",
+        "details": [
+          "Obligatoriskt från 29 september 2024 — även om du redan har foto från B-körkortet.",
+          "Fotografering och signatur på Trafikverkets förarprovskontor — boka tid i förväg.",
+          "Avgift: 120 kr (provavgift, inte trafikskola).",
+          "Fotot används på din taxiförarlegitimation när du ansöker hos Transportstyrelsen."
+        ]
+      },
+      "theoryPractice": {
+        "shortTitle": "Förbered teori",
+        "title": "Steg 3 — Förbered kunskapsprovet",
+        "summary": "Öva taxi-teori i Dinkörkort — trafik, taxitrafik, säkerhet, bemötande och lagstiftning.",
+        "cost": "Gratis i Dinkörkort",
+        "linkLabel": "",
+        "details": [
+          "Kunskapsprovet har två delar — du väljer själv ordning.",
+          "Del 1: säkerhet och beteende (ca 70 frågor, 50 min).",
+          "Del 2: lagstiftning (ca 50 frågor, 50 min).",
+          "Båda delarna måste vara godkända inom 6 månader från första godkända delprovet."
+        ]
+      },
+      "knowledgePart1": {
+        "shortTitle": "Teori del 1",
+        "title": "Steg 4 — Kunskapsprov del 1 (säkerhet & beteende)",
+        "summary": "Planering, körekonomi, miljö, säkerhet, bemötande, fordonskännedom med mera. Minst 48 rätt av 65 poängsatta.",
+        "cost": "420 kr",
+        "linkLabel": "Boka prov hos Trafikverket",
+        "details": [
+          "Nytt foto (steg 2) måste vara klart innan du gör ditt första taxi-prov.",
+          "50 minuter på dator hos Trafikverket.",
+          "Godkända teoridelar får inte vara äldre än 3 år vid ansökan om legitimation.",
+          "Öva med provtest och papperstest i Dinkörkort innan provdagen."
+        ]
+      },
+      "knowledgePart2": {
+        "shortTitle": "Teori del 2",
+        "title": "Steg 5 — Kunskapsprov del 2 (lagstiftning)",
+        "summary": "Taxitrafik, trafikregler och vägmärken. Minst 34 rätt av 46 poängsatta.",
+        "cost": "420 kr",
+        "linkLabel": "Boka prov hos Trafikverket",
+        "details": [
+          "50 minuter — kan göras före eller efter del 1.",
+          "Båda delarna inom 6 månader från första godkända delprovet.",
+          "Kväll/helg: högre avgift enligt Trafikverkets prislista."
+        ]
+      },
+      "drivingTest": {
+        "shortTitle": "Körprov",
+        "title": "Steg 6 — Körprov taxi",
+        "summary": "Minst 35 minuter. Fordonskontroll, passagerares säkerhet, stad och landsväg, körning till angivna mål.",
+        "cost": "1 000 kr",
+        "linkLabel": "Boka körprov hos Trafikverket",
+        "details": [
+          "Giltigt B-körkort och godkänd legitimation (ID) krävs.",
+          "Med Trafikverkets bil: ca 800 kr (vardag) enligt prislista.",
+          "Kväll/helg: ca 1 400 kr. Godkänt körprov max 1 år gammalt vid ansökan."
+        ]
+      },
+      "medical": {
+        "shortTitle": "Läkarintyg",
+        "title": "Steg 7 — Läkarintyg",
+        "summary": "Hälsoundersökning hos läkare — intyg ska vara aktuellt när du ansöker om legitimation.",
+        "cost": "Varierar",
+        "linkLabel": "Transportstyrelsen — krav",
+        "details": [
+          "Intyg ska normalt vara utfärdat inom två månader före ansökan.",
+          "Ta med giltig ID-handling till läkaren.",
+          "Kontrollera exakta krav på Transportstyrelsens webbplats."
+        ]
+      },
+      "application": {
+        "shortTitle": "Ansökan",
+        "title": "Steg 8 — Ansökan om taxiförarlegitimation",
+        "summary": "När teoridelar, körprov och läkarintyg är klara ansöker du hos Transportstyrelsen med e-legitimation.",
+        "cost": "Enligt Transportstyrelsen",
+        "linkLabel": "Ansök hos Transportstyrelsen",
+        "details": [
+          "Ansökan via e-tjänst när alla prov och intyg är godkända.",
+          "Transportstyrelsen prövar lämplighet och handlägger ärendet.",
+          "Legitimationen gäller i fem år (förnyelse enligt gällande regler)."
+        ]
+      }
+    }
+  },
   "taxiHub": {
     "title": "Taxiförarlegitimation",
     "description": "Allt du behöver för att klara taxi-teorin — följ stegen, öva och gör prov.",
