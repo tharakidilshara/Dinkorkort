@@ -98,6 +98,118 @@
       }
     }
   },
+  "bStudyPath": {
+    "pageTitle": "Path to category B licence",
+    "pageDescription": "Step by step from learner's permit to full licence — based on the Swedish process.",
+    "overviewLabel": "Overview — 7 steps",
+    "overview": "Follow the steps in order. Steps 4–5 you can prepare with Dinkörkort. Risk training, eye test and driving test are booked via Transportstyrelsen, Trafikverket or a driving school.",
+    "costLabel": "Cost",
+    "costNote": "Listed fees are official test charges — not driving school or practice driving.",
+    "inAppLabel": "Practice in Dinkörkort",
+    "inAppLinks": {
+      "theory": "Theory",
+      "practice": "Practice by topic",
+      "mock": "Mock test",
+      "exam": "Paper test"
+    },
+    "videosTitle": "Recommended videos",
+    "videosHint": "See what the knowledge test and driving test are like.",
+    "videos": {
+      "knowledgeTestVideo": "Knowledge test (video)",
+      "drivingTestVideo": "Driving test (video)"
+    },
+    "footerNote": "Listed fees and rules may have changed. Always verify current information with Transportstyrelsen and Trafikverket.",
+    "steps": {
+      "permit": {
+        "shortTitle": "Learner's permit",
+        "title": "Step 1 — Learner's permit & health declaration",
+        "summary": "Apply for category B at Transportstyrelsen with BankID and complete the health declaration.",
+        "cost": "Free",
+        "linkLabel": "Transportstyrelsen — apply for category B",
+        "details": [
+          "Log in with BankID on the Transport Agency website and apply for a category B learner's permit.",
+          "Complete the health declaration online as part of the application.",
+          "If BankID says your personal number is not registered, contact Transportstyrelsen to sync data from the Tax Agency."
+        ]
+      },
+      "eyeTest": {
+        "shortTitle": "Eye test",
+        "title": "Step 2 — Eye test",
+        "summary": "Book an eye test with an optician. Results are sent to Transportstyrelsen; you receive your permit via digital mailbox (e.g. Kivra).",
+        "cost": "SEK 150–200",
+        "linkLabel": "",
+        "details": [
+          "Book an appointment with an optician who performs driving licence eye tests.",
+          "The optician uploads results to Transportstyrelsen — this can take a few days up to about a week.",
+          "Once registered, you receive your learner's permit."
+        ]
+      },
+      "risk": {
+        "shortTitle": "Risk training",
+        "title": "Step 3 — Risk education (Risk 1 & Risk 2)",
+        "summary": "Both parts are mandatory. No fixed order — valid for 5 years.",
+        "cost": "SEK 2,000–2,500",
+        "linkLabel": "Example: Risk training in English (Storaholm)",
+        "details": [
+          "Risk 1: alcohol, drugs, fatigue and similar (discussion-based).",
+          "Risk 2: ice, snow and slippery roads (practical driving).",
+          "You may complete Risk 2 before Risk 1.",
+          "Book at a driving school — choose English sessions if needed."
+        ]
+      },
+      "theoryPractice": {
+        "shortTitle": "Theory & practice",
+        "title": "Step 4 — Theory and driving practice",
+        "summary": "Sweden has high standards. Combine driving lessons with theory — use Dinkörkort free to practise questions.",
+        "cost": "Driving school — varies",
+        "linkLabel": "",
+        "details": [
+          "Theory is extensive — many learners fail the driving test, so practise thoroughly.",
+          "Borrow the driving handbook from the library or study online.",
+          "Driving lessons and practice are booked via a driving school — price varies (not included in the test fees above).",
+          "Practise theory questions regularly in Dinkörkort before the knowledge test."
+        ]
+      },
+      "knowledgeTest": {
+        "shortTitle": "Knowledge test",
+        "title": "Step 5 — Theory knowledge test",
+        "summary": "70 questions, 50 minutes. At least 52 correct out of 65 scored (80%). Valid for 4 months.",
+        "cost": "SEK 540 (420 + 120 photo)",
+        "linkLabel": "Book test at Trafikverket",
+        "details": [
+          "5 questions are removed randomly — you need at least 52 correct out of 65.",
+          "Steps 1–3 must be completed before test day (you can book earlier).",
+          "Knowledge test: SEK 420. Licence photo (first time): SEK 120.",
+          "Book in English via Trafikverket's booking site.",
+          "After passing, you have 4 months to pass the driving test."
+        ]
+      },
+      "drivingTest": {
+        "shortTitle": "Driving test",
+        "title": "Step 6 — Driving test",
+        "summary": "About 30 minutes. Requires a passed knowledge test. Covers town, country road, motorway, parking and more.",
+        "cost": "SEK 1,800",
+        "linkLabel": "Book driving test at Trafikverket",
+        "details": [
+          "You must have passed the knowledge test first.",
+          "Vehicle check, city driving, country roads, motorway, reversing, parking.",
+          "Driving to a given destination using road signs only.",
+          "Eco driving, safety and rules are assessed.",
+          "Book the test in English via Trafikverket."
+        ]
+      },
+      "licenseCard": {
+        "shortTitle": "Licence card",
+        "title": "After passing — licence card",
+        "summary": "Trafikverket posts your driving licence to your address after you pass the driving test.",
+        "cost": "approx. SEK 280",
+        "linkLabel": "",
+        "details": [
+          "Your physical driving licence card is sent by post when everything is approved."
+        ]
+      }
+    }
+  },
   "taxiHub": {
     "title": "Taxi driver licence",
     "description": "Everything you need to pass taxi theory — follow the steps, practice and take exams.",

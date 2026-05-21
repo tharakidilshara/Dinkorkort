@@ -167,3 +167,17 @@
     background-position: -200% center;
   }
 }
+
+@keyframes path-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 4px oklch(0.98 0.02 350),
+      0 4px 14px rgba(236, 72, 153, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px oklch(0.96 0.04 350),
+      0 6px 20px rgba(236, 72, 153, 0.45);
+  }
+}
