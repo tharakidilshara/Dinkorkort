@@ -63,5 +63,73 @@
   },
   "hub": {
     "comingSoon": "Menu for study path, practice and exams will be added in the next step."
+  },
+  "bHub": {
+    "title": "Category B licence",
+    "description": "Everything you need to pass the theory test — follow the steps, practice and take exams.",
+    "menuTitle": "What would you like to do?",
+    "menuHint": "Choose an area below. Each part helps you prepare for the knowledge test.",
+    "backToHub": "Back to B menu",
+    "comingSoon": "Content coming soon — we're building this section next.",
+    "options": {
+      "studyPath": {
+        "title": "Steps to your B licence",
+        "description": "Your step-by-step path — from getting started to exam-ready."
+      },
+      "theory": {
+        "title": "Theory",
+        "description": "Read and learn theory with explanations — signs, rules and more."
+      },
+      "practice": {
+        "title": "Practice by topic",
+        "description": "Train questions in one topic at a time with instant feedback."
+      },
+      "mock": {
+        "title": "Mock test",
+        "description": "Mixed questions with a timer — like a real exam, with review after."
+      },
+      "exam": {
+        "title": "Paper test",
+        "description": "Full timed exam simulation — see if you're ready to pass."
+      },
+      "progress": {
+        "title": "Your progress",
+        "description": "See what you've completed, latest scores and topics to improve."
+      }
+    }
+  },
+  "taxiHub": {
+    "title": "Taxi driver licence",
+    "description": "Everything you need to pass taxi theory — follow the steps, practice and take exams.",
+    "menuTitle": "What would you like to do?",
+    "menuHint": "Choose an area below. Each part helps you prepare for the real test.",
+    "backToHub": "Back to taxi menu",
+    "comingSoon": "Content coming soon — we're building this section next.",
+    "options": {
+      "studyPath": {
+        "title": "Steps to your licence",
+        "description": "Your step-by-step path — from getting started to exam-ready."
+      },
+      "theory": {
+        "title": "Theory",
+        "description": "Read and learn taxi theory with explanations for every topic."
+      },
+      "practice": {
+        "title": "Practice by topic",
+        "description": "Train questions in one topic at a time with instant feedback."
+      },
+      "mock": {
+        "title": "Mock test",
+        "description": "Mixed questions with a timer — like a real exam, with review after."
+      },
+      "exam": {
+        "title": "Paper test",
+        "description": "Full timed exam simulation — see if you're ready to pass."
+      },
+      "progress": {
+        "title": "Your progress",
+        "description": "See what you've completed, latest scores and topics to improve."
+      }
+    }
   }
 }

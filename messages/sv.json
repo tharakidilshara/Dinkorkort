@@ -63,5 +63,73 @@
   },
   "hub": {
     "comingSoon": "Meny för studieväg, övning och prov kommer här nästa steg."
+  },
+  "bHub": {
+    "title": "B-körkort",
+    "description": "Allt du behöver för att klara teoriprovet — följ stegen, öva och gör prov.",
+    "menuTitle": "Vad vill du göra?",
+    "menuHint": "Välj ett område nedan. Varje del hjälper dig mot kunskapsprovet.",
+    "backToHub": "Tillbaka till B-menyn",
+    "comingSoon": "Innehåll kommer snart — vi bygger den här delen härnäst.",
+    "options": {
+      "studyPath": {
+        "title": "Steg för B-körkort",
+        "description": "Din väg steg för steg — från start till du är redo för kunskapsprovet."
+      },
+      "theory": {
+        "title": "Teori",
+        "description": "Läs och lär dig teorin med förklaringar — vägmärken, regler och mer."
+      },
+      "practice": {
+        "title": "Övning per ämne",
+        "description": "Öva frågor inom ett specifikt område med direkt feedback."
+      },
+      "mock": {
+        "title": "Provtest",
+        "description": "Blandade frågor med timer — som ett riktigt prov, med genomgång efteråt."
+      },
+      "exam": {
+        "title": "Papperstest",
+        "description": "Fullständigt tidsatt prov i exam-läge — testa om du är redo."
+      },
+      "progress": {
+        "title": "Dina framsteg",
+        "description": "Se vad du klarat, senaste resultat och vilka ämnen du bör öva mer på."
+      }
+    }
+  },
+  "taxiHub": {
+    "title": "Taxiförarlegitimation",
+    "description": "Allt du behöver för att klara taxi-teorin — följ stegen, öva och gör prov.",
+    "menuTitle": "Vad vill du göra?",
+    "menuHint": "Välj ett område nedan. Varje del hjälper dig mot det riktiga provet.",
+    "backToHub": "Tillbaka till taxi-menyn",
+    "comingSoon": "Innehåll kommer snart — vi bygger den här delen härnäst.",
+    "options": {
+      "studyPath": {
+        "title": "Steg för legitimationen",
+        "description": "Din väg steg för steg — från start till du är redo för provet."
+      },
+      "theory": {
+        "title": "Teori",
+        "description": "Läs och lär dig taxi-teori med förklaringar per ämne."
+      },
+      "practice": {
+        "title": "Övning per ämne",
+        "description": "Öva frågor inom ett specifikt område med direkt feedback."
+      },
+      "mock": {
+        "title": "Provtest",
+        "description": "Blandade frågor med timer — som ett riktigt prov, med genomgång efteråt."
+      },
+      "exam": {
+        "title": "Papperstest",
+        "description": "Fullständigt tidsatt prov i exam-läge — testa om du är redo."
+      },
+      "progress": {
+        "title": "Dina framsteg",
+        "description": "Se vad du klarat, senaste resultat och vilka ämnen du bör öva mer på."
+      }
+    }
   }
 }

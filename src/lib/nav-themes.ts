@@ -24,20 +24,20 @@ export const navThemes: Record<NavVariant, NavTheme> = {
   },
   b: {
     shell:
-      "border-b border-pink-200/60 bg-gradient-to-r from-pink-50/95 via-white/95 to-rose-50/90 shadow-sm backdrop-blur-md",
-    logo: "bg-gradient-to-br from-pink-400 to-rose-500 shadow-md shadow-pink-300/40 ring-1 ring-pink-200/80",
+      "border-b border-pink-300/60 bg-gradient-to-r from-pink-100/98 via-rose-100/95 to-pink-200/90 shadow-sm backdrop-blur-md",
+    logo: "bg-gradient-to-br from-pink-500 to-rose-600 shadow-md shadow-pink-400/40 ring-1 ring-pink-300/70",
     logoIcon: "text-white",
     brand: "text-pink-950",
-    badge: "border-pink-200/80 bg-pink-100/80 text-pink-800/90",
+    badge: "border-pink-300/70 bg-pink-200/90 text-pink-900",
     locale: "light",
   },
   taxi: {
     shell:
-      "border-b border-yellow-200/60 bg-gradient-to-r from-yellow-50/95 via-white/95 to-amber-50/90 shadow-sm backdrop-blur-md",
-    logo: "bg-gradient-to-br from-amber-400 to-yellow-500 shadow-md shadow-amber-300/40 ring-1 ring-yellow-200/80",
+      "border-b border-amber-200/70 bg-gradient-to-r from-amber-50/98 via-white/98 to-yellow-50/95 shadow-sm backdrop-blur-md",
+    logo: "bg-gradient-to-br from-amber-400 to-yellow-500 shadow-md shadow-amber-300/35 ring-1 ring-amber-200/80",
     logoIcon: "text-white",
     brand: "text-amber-950",
-    badge: "border-yellow-200/80 bg-yellow-100/80 text-amber-900/90",
+    badge: "border-amber-200/80 bg-amber-100/90 text-amber-900/90",
     locale: "light",
   },
   default: {

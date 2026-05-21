@@ -34,15 +34,15 @@ export const licenceThemes: Record<LicenceId, LicenceTheme> = {
   b: {
     id: "b",
     gradient:
-      "bg-gradient-to-br from-pink-100 via-rose-50 to-pink-200/90",
+      "bg-gradient-to-br from-pink-200 via-rose-100 to-pink-300/90",
     gradientHover:
-      "group-hover:from-pink-50 group-hover:via-rose-100 group-hover:to-pink-100",
-    glow: "shadow-[0_24px_48px_-12px_rgba(244,114,182,0.35)]",
-    ring: "ring-pink-300/60 group-hover:ring-pink-400/80",
-    mesh: "bg-[radial-gradient(ellipse_at_top_right,rgba(251,207,232,0.8),transparent_60%)]",
-    iconBg: "bg-pink-200/80 shadow-sm",
-    iconColor: "text-pink-700",
-    badge: "border-pink-300/50 bg-pink-200/60 text-pink-800",
+      "group-hover:from-pink-100 group-hover:via-rose-200 group-hover:to-pink-200",
+    glow: "shadow-[0_24px_48px_-12px_rgba(236,72,153,0.4)]",
+    ring: "ring-pink-400/50 group-hover:ring-pink-500/70",
+    mesh: "bg-[radial-gradient(ellipse_at_top_right,rgba(244,114,182,0.45),transparent_60%)]",
+    iconBg: "bg-pink-300/85 shadow-sm",
+    iconColor: "text-pink-800",
+    badge: "border-pink-400/50 bg-pink-300/70 text-pink-900",
     title: "text-pink-950",
     description: "text-pink-900/75",
     featureText: "text-pink-900/85",
@@ -55,8 +55,8 @@ export const licenceThemes: Record<LicenceId, LicenceTheme> = {
     heroVehicle: "text-pink-200/[0.06]",
     heroVehicleGlow:
       "drop-shadow-[0_0_80px_rgba(236,72,153,0.45)] drop-shadow-[0_0_140px_rgba(244,114,182,0.25)]",
-    highlightBorder: "sm:border-pink-300/40",
-    highlightIcon: "bg-pink-100 text-pink-700",
+    highlightBorder: "sm:border-pink-400/40",
+    highlightIcon: "bg-pink-200 text-pink-800",
   },
   taxi: {
     id: "taxi",
