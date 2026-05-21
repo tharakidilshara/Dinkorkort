@@ -38,7 +38,7 @@ export function LocaleSwitcher({
   return (
     <div
       className={cn(
-        "flex items-center gap-0.5 rounded-xl p-1 font-nav",
+        "flex items-center gap-0.5 rounded-xl p-1",
         isDark
           ? "border border-white/12 bg-white/[0.06] backdrop-blur-sm"
           : "border border-border/80 bg-muted/40"

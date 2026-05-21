@@ -15,7 +15,7 @@ export async function SiteHeader({ variant = "default" }: SiteHeaderProps) {
   const isHome = variant === "home";
 
   return (
-    <header className={cn("sticky top-0 z-50 font-nav", theme.shell)}>
+    <header className={cn("sticky top-0 z-50", theme.shell)}>
       {isHome && (
         <div
           className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-pink-400/50 to-transparent"
